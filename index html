@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بصمتي الرقمية | شبكة وأمن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <main class="cyber-card">
+    <div class="status-badge">
+      <span class="pulse-dot"></span>
+      <span>النظام متصل • جاهزة للإبداع</span>
+    </div>
+
+    <h1>مرحباً، أنا ريان</h1>
+    <p class="tagline">مهندسة شبكات وأمن سيبراني طموحة — أبني، أؤمّن، وأصمم للمستقبل.</p>
+
+    <div class="skills-grid">
+      <div class="skill-chip">هندسة الشبكات</div>
+      <div class="skill-chip">أمن البنية التحتية</div>
+      <div class="skill-chip">تطوير الويب</div>
+      <div class="skill-chip">تصميم الواجهات</div>
+    </div>
+
+    <div class="terminal-box">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="term-title">status.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> الهدف: احتراف هندسة وأمن الشبكات</p>
+        <p><span class="prompt">$</span> الأدوات: شغف لا يتوقف وتعلّم مستمر</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
